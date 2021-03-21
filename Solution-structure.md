@@ -10,10 +10,10 @@ Contains all the configurations files (json) and the classes needed it for mappi
 A simple client that is doing requests to the server. Does not use classes just static functions.
 
 **CalculatorService.CrossCutting:**<br/>
-Classes that belong to the infrastructure.<br/>
+Components and services that belong to the infrastructure.<br/>
 
 **CalculatorService.Domain:**<br/>
-Classes of the logic and models of the domain. That contains:<br/>
+Components, services and models of the domain. That contains:<br/>
 - Models: Animic models.<br/>
 - Operations: Calculation necessary for each operation. The operations are separated by classes.<br/>
 Service for tracking and the repository.<br/>
