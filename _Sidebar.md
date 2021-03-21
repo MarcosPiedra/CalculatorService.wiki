@@ -9,4 +9,4 @@
 * [Tests](Tests)<br />
 * [Deployment](Deployment)<br />
 * [Package references](Package-references)<br />
-* [Timmings](Timmings)<br />
+* [Timings](Timings)<br />
