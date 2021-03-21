@@ -21,7 +21,7 @@ In the picture above you can see line `operation ->`, in this line you need to p
 
 To consider:
 - If you put incorrect data, don't send the request and will need to type an operation.
-- Each operation has different rules. Please visit the rules. If you send an invalid data for the system, it will show the incorrect data.
+- Each operation has different rules. Please visit the [rules](Rules). If you send an invalid data for the system, it will show the incorrect data.
 - If there are any other error, then will show it.
 
 An example:<br/><br/>
