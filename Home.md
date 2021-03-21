@@ -10,5 +10,5 @@ Welcome to the CalculatorService wiki!
 * [Database](Database)<br />
 * [Tests](Tests)<br />
 * [Deployment](Deployment)<br />
-* [Nuget](Nuget)<br />
-* [Timmings](Timmings)<br />
+* [Package references](Package-references)<br />
+* [Timings](Timings)<br />
