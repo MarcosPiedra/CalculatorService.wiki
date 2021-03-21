@@ -1,0 +1,4 @@
+Entity Framework Core
+AutoMapper
+FluentValidation
+NLog
