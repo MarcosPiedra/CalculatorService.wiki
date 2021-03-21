@@ -11,4 +11,4 @@
 * Similar to the repository in DDD (avoid aggregate and so on)
 
 **Decorator:**
-* In order to track the operations It has implemented this pattern (registered in the database).
+* In order to track the operations It has implemented this pattern.
