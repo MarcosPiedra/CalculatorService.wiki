@@ -2,7 +2,7 @@
     * [Rules](Rules)<br />
 * [Solution structure](Solution-structure)<br />
 * [Architecture](Architecture)<br />
-* [Patterns](Patterns)<br />
+    * [Patterns](Patterns)<br />
 * [Code](Code)<br />
 * [Diagnosis](Diagnosis)<br />
 * [Database](Database)<br />
