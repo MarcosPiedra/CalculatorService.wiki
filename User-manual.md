@@ -2,7 +2,7 @@ In this document I will show how to use the software. <br/>
 The software is composed for a client and server, the client is a console that you can interact with the server part. And the server will manage the logic and store the data if it is needed. <br/>
 In the next picture you can see the menu when execute the console:<br/>
 
-![image](https://user-images.githubusercontent.com/47445426/111911190-c74ce480-8a64-11eb-9f64-071813dcf4db.png)
+![image](https://user-images.githubusercontent.com/47445426/111913685-8ad2b600-8a6f-11eb-88a1-86e21565a141.png)
 
 The general proccedement is type te operation, put the data it is required and the client will interact with the server and will show the results. In all the steps (the request to server and response in raw format) it shows the raw data transferred.
 
