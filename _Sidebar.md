@@ -1,6 +1,6 @@
 * [User-manual](User-manual)<br />
     * [Rules](Rules)<br />
-* [Solution structure](Solution structure)<br />
+* [Solution structure](Solution-structure)<br />
 * [Architecture](Architecture)<br />
 * [Patterns](Patterns)<br />
 * [Code](Code)<br />
