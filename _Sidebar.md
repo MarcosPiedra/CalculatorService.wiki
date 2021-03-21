@@ -1,4 +1,4 @@
-* [How does it work](https://github.com/MarcosPiedra/CalculatorService/wiki/Calculator-Service)<br />
+* [User manual](https://github.com/MarcosPiedra/CalculatorService/wiki/Calculator-Service)<br />
     * [Rules](a)<br />
 * [Solution structure](https://github.com/MarcosPiedra/CalculatorService/wiki/Calculator-Service)<br />
 * [Architecture](https://github.com/MarcosPiedra/CalculatorService/wiki/Calculator-Service)<br />
