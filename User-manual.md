@@ -4,7 +4,7 @@ In the next picture you can see the menu when execute the console:<br/>
 
 ![image](https://user-images.githubusercontent.com/47445426/111913685-8ad2b600-8a6f-11eb-88a1-86e21565a141.png)
 
-The general proccedement is type the operation, put the data it is required and the client will interact with the server and will show the results. In all the steps (the request to server and response in raw format) it shows the raw data transferred.
+The general proccedement is type the operation, put the data it is required and the client will interact with the server and will show the results. In all the steps (the request to server and response) it shows the raw data transferred.
 
 In the picture above you can see line `operation ->`, in this line you need to put some of the actions (a letter) to perform. The operations and the data that require it is the following:
 - Divide (typing `D`). Need to enter the dividend and divisor. The response will show the quotient and remainder.
