@@ -1,4 +1,4 @@
-* [User-manual](User-manual)<br />
+* [User manual](User-manual)<br />
     * [Rules](Rules)<br />
 * [Solution structure](Solution-structure)<br />
 * [Architecture](Architecture)<br />
