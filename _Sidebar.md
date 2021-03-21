@@ -1,7 +1,8 @@
-How does it workSolution structure
-* Code
-* Architecture
-* Patterns
-* Tests
-* Deployment
-* Nuget
+##### How does it work
+##### Solution structure
+##### Code
+##### Architecture
+##### Patterns
+##### Tests
+##### Deployment
+##### Nuget
