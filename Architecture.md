@@ -1,3 +1,6 @@
-Mainly are focused in a domain with separation of concerns using several patterns like MVC or DI. In the follow image you can see a schema:
+Mainly are focused in a domain with separation of concerns using several patterns like MVC or DI. In terms of software design It has developed using SOLID where the components can be reemplazable, working in parallel or late binding (among other advantages). 
 
-![image](https://user-images.githubusercontent.com/47445426/111916056-7a273d80-8a79-11eb-80da-03e24bdf0489.png)
+In the follow image you can see a very simple schema:
+
+![aa (1)](https://user-images.githubusercontent.com/47445426/111916215-1bae8f00-8a7a-11eb-8429-e26c22c5f571.png)
+
