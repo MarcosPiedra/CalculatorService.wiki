@@ -1,0 +1,8 @@
+[How does it work](https://github.com/MarcosPiedra/CalculatorService/wiki/Calculator-Service)
+[Solution structure](https://github.com/MarcosPiedra/CalculatorService/wiki/Calculator-Service)
+Code
+Architecture
+Patterns
+Tests
+Deployment
+Nuget
