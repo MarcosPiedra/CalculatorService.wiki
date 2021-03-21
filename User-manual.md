@@ -22,3 +22,7 @@ In the picture above you can see line `operation ->`, in this line you need to p
 To consider:
 - If you put incorrect data, don't send the request and will need to type an operation.
 - Each operation has different rules. Please visit the rules. If you send an invalid data for the system, it will show the incorrect data.
+- If there are any other error, then will show it.
+
+An example:
+![image](https://user-images.githubusercontent.com/47445426/111913986-82c74600-8a70-11eb-9bd0-7704b4ea2154.png)
