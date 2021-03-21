@@ -8,5 +8,5 @@
 * [Database](Database)<br />
 * [Tests](Tests)<br />
 * [Deployment](Deployment)<br />
-* [Nuget](Nuget)<br />
+* [Package references](Package-references)<br />
 * [Timmings](Timmings)<br />
