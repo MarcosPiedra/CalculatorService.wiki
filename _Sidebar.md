@@ -1,8 +1,8 @@
 [How does it work](https://github.com/MarcosPiedra/CalculatorService/wiki/Calculator-Service)<br />
 [Solution structure](https://github.com/MarcosPiedra/CalculatorService/wiki/Calculator-Service)<br />
-Code<br />
-Architecture<br />
-Patterns<br />
-Tests<br />
-Deployment<br />
-Nuget<br />
+[Code](https://github.com/MarcosPiedra/CalculatorService/wiki/Calculator-Service)<br />
+[Architecture](https://github.com/MarcosPiedra/CalculatorService/wiki/Calculator-Service)<br />
+[Patterns](https://github.com/MarcosPiedra/CalculatorService/wiki/Calculator-Service)<br />
+[Tests](https://github.com/MarcosPiedra/CalculatorService/wiki/Calculator-Service)<br />
+[Deployment](https://github.com/MarcosPiedra/CalculatorService/wiki/Calculator-Service)<br />
+[Nuget](https://github.com/MarcosPiedra/CalculatorService/wiki/Calculator-Service)<br />
