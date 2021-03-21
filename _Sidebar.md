@@ -1,5 +1,5 @@
 * [User-manual](https://github.com/MarcosPiedra/CalculatorService/wiki/User-manual)<br />
-    * [Rules](a)<br />
+    * [Rules](Rules)<br />
 * [Solution structure](https://github.com/MarcosPiedra/CalculatorService/wiki/Calculator-Service)<br />
 * [Architecture](https://github.com/MarcosPiedra/CalculatorService/wiki/Calculator-Service)<br />
 * [Patterns](https://github.com/MarcosPiedra/CalculatorService/wiki/Calculator-Service)<br />
