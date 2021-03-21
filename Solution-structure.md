@@ -27,7 +27,7 @@ Contains:
 - Controllers: Definition of the method of the service.<br/>
 - DTOs: Used for the request and response.<br/>
 - Mapping: Configurations of AutoMapper.<br/>
-- Middleware: Pipeline to handle requests. There is a class for manage general basically belongs in controllers.<br/>
+- Middleware: Pipeline to handle requests. There is a class for manage exceptions basically belongs in controllers.<br/>
 - Validation: Rules configure with FluentValidation<br/>
 
 **CalculatorService.WebAPI.Tests.Integration:**<br/>
