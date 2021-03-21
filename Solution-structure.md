@@ -19,7 +19,7 @@ Classes of the logic and models of the domain. That contains:<br/>
 Service for tracking and the repository.<br/>
 
 **CalculatorService.SqlDataAccess:**<br/>
-Definition of the db context and your configuration (mapping to the db separated by files)<br/>
+Definition of the db context and their configuration (mapping to the db separated by files)<br/>
 
 **CalculatorService.WebAPI:**<br/>
 Contains:
