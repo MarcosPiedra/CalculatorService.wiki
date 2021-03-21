@@ -1,5 +1,4 @@
-How does it work
-* Solution structure
+How does it workSolution structure
 * Code
 * Architecture
 * Patterns
