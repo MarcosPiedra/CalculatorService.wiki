@@ -1,12 +1,12 @@
-* [User-manual](https://github.com/MarcosPiedra/CalculatorService/wiki/User-manual)<br />
+* [User-manual](User-manual)<br />
     * [Rules](Rules)<br />
-* [Solution structure](https://github.com/MarcosPiedra/CalculatorService/wiki/Calculator-Service)<br />
-* [Architecture](https://github.com/MarcosPiedra/CalculatorService/wiki/Calculator-Service)<br />
-* [Patterns](https://github.com/MarcosPiedra/CalculatorService/wiki/Calculator-Service)<br />
-* [Code](https://github.com/MarcosPiedra/CalculatorService/wiki/Calculator-Service)<br />
-* [Diagnosis](https://github.com/MarcosPiedra/CalculatorService/wiki/Calculator-Service)<br />
-* [Database](https://github.com/MarcosPiedra/CalculatorService/wiki/Calculator-Service)<br />
-* [Tests](https://github.com/MarcosPiedra/CalculatorService/wiki/Calculator-Service)<br />
-* [Deployment](https://github.com/MarcosPiedra/CalculatorService/wiki/Calculator-Service)<br />
-* [Nuget](https://github.com/MarcosPiedra/CalculatorService/wiki/Calculator-Service)<br />
-* [Timmings](https://github.com/MarcosPiedra/CalculatorService/wiki/Calculator-Service)<br />
+* [Solution structure](Solution structure)<br />
+* [Architecture](Architecture)<br />
+* [Patterns](Patterns)<br />
+* [Code](Code)<br />
+* [Diagnosis](Diagnosis)<br />
+* [Database](Database)<br />
+* [Tests](Tests)<br />
+* [Deployment](Deployment)<br />
+* [Nuget](Nuget)<br />
+* [Timmings](Timmings)<br />
