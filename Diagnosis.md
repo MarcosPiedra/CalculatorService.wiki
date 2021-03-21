@@ -1,1 +1,1 @@
-Use of the nlog for the log of the software. The destinations are put in a console and in a file located in the folder log, and each log file is separated by the date.
+Use of the nlog for the log of the software system. The listenners are the console and a file located in the folder log. The file's log is separated by the date.
