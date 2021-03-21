@@ -1,0 +1,1 @@
+Use of the log for the log of the software. The destinations are put in a console and in a file located in the folder log, and each log file is separated by the date.
