@@ -6,7 +6,7 @@ In the next picture you can see the menu when execute the console:<br/>
 
 The general proccedement is type the operation, put the data it is required and the client will interact with the server and will show the results. In all the steps (the request to server and response) it shows the raw data transferred.
 
-In the picture above you can see line `operation ->`, in this line you need to put some of the actions (a letter) to perform. The operations and the data that require it is the following:
+In the picture above you can see line `operation ->`, in this line you need to put some of the actions (a letter) to perform it. The operations and the data that require it is the following:
 - Divide (typing `D`). Need to enter the dividend and divisor. The response will show the quotient and remainder.
 - Multiplication (typing `M`). Need to enter a list of numbers separated by comma. The response will show the product of them.
 - Square (typing `Q`). Need to enter a number. The response will show the square.
