@@ -1,4 +1,4 @@
-In this document shows how to use the software. <br/>
+In this document explain how to use the software. <br/>
 The software is composed for a client and server, the client is a console that you can interact with the server part. And the server will manage the logic and store the data if it is needed. <br/>
 In the next picture you can see the menu when execute the console:<br/>
 
